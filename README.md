@@ -1,0 +1,1 @@
+# Ejercicio Punto sencillo POO
